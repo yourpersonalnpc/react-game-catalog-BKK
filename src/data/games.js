@@ -288,4 +288,24 @@ export const games = [
     rating: 79
 
   },
+  {
+    id:26,
+    title: "Red Dead Redemption 2 ",
+    genre:"Przygodowa gra akcji (action-adventure) z otwartym światem (sandbox)." ,
+    price:258.99,
+    year: 2018,
+    description:"Wcielasz się w wyjętego spod prawa rewolwerowca Arthura Morgana, walczącego o przetrwanie swojego gangu i własną moralność podczas ucieczki przed stróżami prawa oraz łowcami nagród na surowym, schyłkowym Dzikim Zachodzie.",
+    image:"/images/rdr2.webp",
+    rating: 97
+  },
+  {
+    id:27,
+    title: "Plants vs. Zombies: Battle for Neighborville ",
+    genre:"Trzecioosobowa strzelanka (TPS) z elementami gry akcji i strzelanki z bohaterami (hero shooter)." ,
+    price:28.99,
+    year: 2019,
+    description:"Zwariowana, trzecioosobowa strzelanka drużynowa, w której wcielasz się w jedną z barwnych roślin lub szalonych zombie, walczących o dominację i terytorium poprzez chaotyczne, pełne humoru starcia z wykorzystaniem unikalnych mocy na zróżnicowanych przedmieściach miasteczka Neighborville.",
+    image:"/images/pvz.jpg",
+    rating:77
+  }
 ];

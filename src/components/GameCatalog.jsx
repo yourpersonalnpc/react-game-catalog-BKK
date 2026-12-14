@@ -19,19 +19,21 @@ function GameCatalog({ games }) {
   }
 return (
 <>
-  <div className="game-catalog">
-      <SearchBar onSearchChange={onSearchChanged} />
-      <div className="row game-list">
-          {
-            filteredContent.map( game =>
-              <div key={game.id} className="col-12 col-md-6 col-lg-4">
-                <GameCard game={game} />
-              </div>
-            )
-          }
-      </div>
+<div className="row">
+  <div id="lewak" className="col-2"></div>
+  <div className="game-catalog col-8">
+    <SearchBar onSearchChange={onSearchChanged} />
+    <div className="row game-list g-4">
+      {filteredContent.map((game) => (
+        <div key={game.id} className="col-12 col-md-6 col-lg-4">
+          <GameCard game={game} />
+        </div>
+      ))}
     </div>
-  <footer>
+  </div>
+  <div id="prawak" className="col-2"></div>
+</div>
+    <footer>
     
   </footer>
   </>

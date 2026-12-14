@@ -5,7 +5,7 @@ function App() {
   // TODO: dopracować układ strony (nagłówek, odstępy)
 
   return (
-    <div className="container">
+    <div className="container-fluid p-0">
       <header className="app-header">
         <h1 className="app-title">Game Catalog</h1>
       </header>

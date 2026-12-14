@@ -33,7 +33,7 @@ return (
   </div>
   <div id="prawak" className="col-2"></div>
 </div>
-    <footer>
+        <footer>
     
   </footer>
   </>

@@ -16,7 +16,7 @@
 
 */
 body{
-  background-color: #FF5964;
+  background-color: #80B192;
   font-family: Geneva;
 }
 .app-header{
@@ -35,9 +35,10 @@ background-color: #FFFFFF;
   display: flex;
 }
 .game-card{
-  background-color: #6BF178;
+  background-color: #A1E887;
   height: 400px;    
   text-align: center;
+  overflow-y: auto;
 }
 .game-card-image{
   height: 200px;
@@ -58,20 +59,25 @@ background-color: #FFFFFF;
 footer{
   background-image:url("fire.gif");
   width: 100%;
-  height: 500px;
+  height: 300px;
+  margin-top: 20px;
 }
 @keyframes koloro{
-  0%{background-color:#FF5964 ;}
+  0%{background-color:#80B192 ;}
   20%{background-color:#6BF178 ;}
   40%{background-color: #FFFFFF;}
-  60%{background-color: #35A7FF;}
-  80%{background-color: #FFE74C;}
-  100%{background-color:#FF5964 ;}
+  60%{background-color: #6A8D92;}
+  80%{background-color: #A1E887;}
+  100%{background-color:#80B192 ;}
 }
 #przycisko:hover{
   animation-name: obrot;
   animation-iteration-count: infinite;
   animation-duration: 1s;
+}
+#przycisko{
+  background-color: #4B4E6D;
+  outline-color: #4B4E6D;
 }
 @keyframes obrot{
   50%{transform: rotate(360deg);}
@@ -82,7 +88,7 @@ footer{
   background-position: top center;
 }
 #prawak{
-  background-image: url(freerobux.webp);
+  background-image: url(vbux.jpg);
   background-size: contain;
   background-position: top center;
 }

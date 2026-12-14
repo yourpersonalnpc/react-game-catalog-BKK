@@ -21,7 +21,9 @@ function GameCatalog({ games }) {
   }
 return (
 <>
-  <div className="game-catalog">
+<div className="row">
+  <div id="lewak" className="col-2"></div>
+  <div className="game-catalog col-8">
     <SearchBar onSearchChange={onSearchChanged} />
     <div className="row game-list g-4">
       {filteredContent.map((game) => (
@@ -31,7 +33,9 @@ return (
       ))}
     </div>
   </div>
-  <footer>
+  <div id="prawak" className="col-2"></div>
+</div>
+    <footer>
     
   </footer>
   </>

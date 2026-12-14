@@ -1,5 +1,4 @@
 .app-title {
-  margin: 24px 0;
   text-align: center;
   background-color: #FFE74C;
   animation-name: koloro;
@@ -37,7 +36,7 @@ background-color: #FFFFFF;
 }
 .game-card{
   background-color: #6BF178;
-  height: 400px;
+  height: 400px;    
   text-align: center;
 }
 .game-card-image{
@@ -60,7 +59,6 @@ footer{
   background-image:url("fire.gif");
   width: 100%;
   height: 500px;
-  bottom:auto;
 }
 @keyframes koloro{
   0%{background-color:#FF5964 ;}
@@ -73,8 +71,18 @@ footer{
 #przycisko:hover{
   animation-name: obrot;
   animation-iteration-count: infinite;
-  animation-duration: 50ms;
+  animation-duration: 1s;
 }
 @keyframes obrot{
   50%{transform: rotate(360deg);}
+}
+#lewak{
+  background-image: url(freerobux.webp);
+  background-size: contain;
+  background-position: top center;
+}
+#prawak{
+  background-image: url(freerobux.webp);
+  background-size: contain;
+  background-position: top center;
 }
